@@ -766,7 +766,7 @@ public class MuleMigrator {
     private static Map<String, String> genProjectArtifacts(ContextBase ctx, MuleLogger logger) {
         logger.logState("Generating Ballerina.toml...");
         String version = "0.1.0";
-        String distribution = "2201.12.3";
+        String distribution = "2201.14.2";
 
         StringBuilder tomlContent = new StringBuilder("""
                 [package]

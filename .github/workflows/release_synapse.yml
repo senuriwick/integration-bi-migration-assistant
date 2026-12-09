@@ -28,7 +28,7 @@ jobs:
       - uses: ballerina-platform/setup-ballerina@v1
         name: Install Ballerina
         with:
-          version: 2201.13.3
+          version: 2201.14.2
 
       - name: Update synapseVersion
         run: sed -i 's/^synapseVersion=\(.*\)-SNAPSHOT$/synapseVersion=\1/' gradle.properties

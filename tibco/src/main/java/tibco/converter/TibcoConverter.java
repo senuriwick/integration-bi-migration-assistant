@@ -562,7 +562,7 @@ public class TibcoConverter {
 
     private static String ballerinaToml(ProjectConversionContext cx) {
         String version = "0.1.0";
-        String distribution = "2201.12.0";
+        String distribution = "2201.14.2";
 
         StringBuilder tomlContent = new StringBuilder("""
                 [package]

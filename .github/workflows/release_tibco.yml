@@ -28,7 +28,7 @@ jobs:
       - uses: ballerina-platform/setup-ballerina@v1
         name: Install Ballerina
         with:
-          version: 2201.12.3
+          version: 2201.14.2
 
       - name: Set ENV Variables
         run: |

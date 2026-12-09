@@ -2,5 +2,5 @@
 org = "wso2"
 name = "tool_migrate_mirth"
 version = "1.0.4"
-distribution = "2201.12.10"
+distribution = "2201.14.2"
 keywords = ["migrate-mirth", "mirth-migrate", "mirth-channel", "mirthconnect", "mirth"]

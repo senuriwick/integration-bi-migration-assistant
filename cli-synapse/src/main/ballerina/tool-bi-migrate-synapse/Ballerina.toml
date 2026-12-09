@@ -2,5 +2,5 @@
 org = "wso2"
 name = "tool_migrate_synapse"
 version = "0.1.0"
-distribution = "2201.12.3"
+distribution = "2201.14.2"
 keywords = ["migrate-synapse", "synapse-migrate", "synapse", "migrator"]
